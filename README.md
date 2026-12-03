@@ -23,8 +23,8 @@ A full-stack MERN (MongoDB, Express, React, Node.js) task management application
 
 ## Live Demo
 
-- Frontend: _(add link after deployment)_
-- Backend API: _(add link after deployment)_
+- Frontend: https://task-mern-frontend-six.vercel.app
+- Backend API: https://task-mern-api-i90m.onrender.com
 
 ## Running Locally
 
